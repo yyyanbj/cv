@@ -97,6 +97,24 @@
 \newcommand*{\fontdir}[1][fonts/]{\def\@fontdir{#1}}
 \fontdir
 
+% Enable CJK glyph selection and Chinese line-breaking rules. Without xeCJK,
+% XeLaTeX treats consecutive Han characters as one unbreakable word.
+\RequirePackage{xeCJK}
+\setCJKmainfont[
+  Path=\@fontdir,
+  UprightFont=SourceHanSerifSC-Regular.otf,
+  ItalicFont=SourceHanSerifSC-Regular.otf,
+  BoldFont=SourceHanSerifSC-Bold.otf,
+  BoldItalicFont=SourceHanSerifSC-Bold.otf
+]{SourceHanSerifSC}
+\setCJKsansfont[
+  Path=\@fontdir,
+  UprightFont=SourceHanSansSC-Regular.otf,
+  ItalicFont=SourceHanSansSC-Regular.otf,
+  BoldFont=SourceHanSansSC-Bold.otf,
+  BoldItalicFont=SourceHanSansSC-Bold.otf
+]{SourceHanSansSC}
+
 
 %-------------------------------------------------------------------------------
 %                Configuration for layout
